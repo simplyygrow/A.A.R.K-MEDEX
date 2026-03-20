@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A.A.R.K Medex — Meta Ads Strategy 2026</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; background: #f4f6fb; color: #1a1a2e; }
+  .hero { background: linear-gradient(135deg, #1A3C8F 0%, #0d2466 100%); color: white; padding: 48px 40px; text-align: center; }
+  .hero h1 { font-size: 38px; font-weight: 700; letter-spacing: 1px; }
+  .hero p { font-size: 16px; color: #b8d0ff; margin-top: 8px; }
+  .hero .budget-badge { display: inline-block; background: #FFE58F; color: #7a4a00; font-weight: 700; font-size: 18px; padding: 10px 28px; border-radius: 30px; margin-top: 20px; }
+  .container { max-width: 1000px; margin: 0 auto; padding: 32px 20px; }
+  .section { background: white; border-radius: 12px; padding: 28px 32px; margin-bottom: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+  .section-title { font-size: 22px; font-weight: 700; color: #1A3C8F; border-bottom: 3px solid #1A3C8F; padding-bottom: 10px; margin-bottom: 20px; }
+  .section-subtitle { font-size: 16px; font-weight: 600; color: #333; margin: 16px 0 8px; }
+  p { font-size: 15px; color: #444; line-height: 1.7; }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+  th { background: #1A3C8F; color: white; padding: 10px 14px; text-align: left; }
+  td { padding: 9px 14px; border-bottom: 1px solid #e8eaf0; }
+  tr:nth-child(even) td { background: #f5f7fb; }
+  .info-box { background: #EEF3FF; border-left: 4px solid #1A3C8F; border-radius: 8px; padding: 14px 18px; margin: 16px 0; }
+  .success-box { background: #eafaf1; border-left: 4px solid #1B6B3A; border-radius: 8px; padding: 14px 18px; margin: 16px 0; }
+  .warn-box { background: #fff8ec; border-left: 4px solid #C45000; border-radius: 8px; padding: 14px 18px; margin: 16px 0; }
+  .purple-box { background: #f5eeff; border-left: 4px solid #6A0DAD; border-radius: 8px; padding: 14px 18px; margin: 16px 0; }
+  .box-title { font-weight: 700; font-size: 16px; margin-bottom: 8px; }
+  .info-box .box-title { color: #1A3C8F; }
+  .success-box .box-title { color: #1B6B3A; }
+  .warn-box .box-title { color: #C45000; }
+  .purple-box .box-title { color: #6A0DAD; }
+  ul { padding-left: 20px; }
+  ul li { font-size: 14px; color: #444; margin: 5px 0; line-height: 1.6; }
+  .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 14px; }
+  .kpi-card { background: #f5f7fb; border-radius: 10px; padding: 16px; text-align: center; border: 1px solid #dde3f0; }
+  .kpi-card .num { font-size: 26px; font-weight: 700; color: #1A3C8F; }
+  .kpi-card .num2 { font-size: 22px; font-weight: 700; color: #1B6B3A; }
+  .kpi-card .label { font-size: 12px; color: #777; margin-top: 4px; }
+  .kpi-card .sub { font-size: 11px; color: #aaa; margin-top: 2px; }
+  .do-dont { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 14px; }
+  .do-col { background: #eafaf1; border-radius: 10px; padding: 16px; }
+  .dont-col { background: #fef0ef; border-radius: 10px; padding: 16px; }
+  .do-col h4 { color: #1B6B3A; font-size: 15px; margin-bottom: 10px; }
+  .dont-col h4 { color: #C0392B; font-size: 15px; margin-bottom: 10px; }
+  .do-col li { color: #1B6B3A; font-size: 13px; }
+  .dont-col li { color: #C0392B; font-size: 13px; }
+  .week-row { display: flex; gap: 14px; margin-bottom: 14px; align-items: flex-start; }
+  .week-badge { background: #1A3C8F; color: white; border-radius: 8px; padding: 8px 16px; font-weight: 700; font-size: 13px; min-width: 70px; text-align: center; }
+  .week-content { flex: 1; background: #f5f7fb; border-radius: 8px; padding: 12px 16px; }
+  .week-content .task { font-weight: 600; font-size: 14px; color: #1A3C8F; margin-bottom: 4px; }
+  .week-content .deliver { font-size: 13px; color: #555; }
+  .copy-box { background: #f0f4ff; border: 1px solid #c5d3f0; border-radius: 10px; padding: 16px 20px; margin: 12px 0; }
+  .copy-box .headline { font-weight: 700; font-size: 15px; color: #1A3C8F; margin-bottom: 6px; }
+  .copy-box .body-copy { font-size: 13px; color: #444; margin-bottom: 8px; line-height: 1.6; }
+  .copy-box .cta { display: inline-block; background: #1A3C8F; color: white; padding: 5px 14px; border-radius: 6px; font-size: 12px; font-weight: 600; }
+  .footer { background: #1A3C8F; color: white; text-align: center; padding: 30px 20px; margin-top: 30px; }
+  .footer a { color: #b8d0ff; text-decoration: none; }
+  @media (max-width: 600px) {
+    .hero { padding: 30px 16px; }
+    .hero h1 { font-size: 26px; }
+    .section { padding: 20px 16px; }
+    .do-dont { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>A.A.R.K MEDEX</h1>
+  <p>Meta Ads Strategy — Global Pharma Campaign 2026</p>
+  <div class="budget-badge">Monthly Budget: ₹15,000 – ₹20,000</div>
+</div>
+
+<div class="container">
+
+  <!-- SECTION 1: OVERVIEW -->
+  <div class="section">
+    <div class="section-title">1. Campaign Overview & Objective</div>
+    <p>A.A.R.K Medex ek global online pharmacy hai jo 20+ therapeutic categories mein 500+ products worldwide deliver karti hai. Yeh Meta Ads strategy ₹15,000–₹20,000 monthly budget ko efficiently use karke global sales aur leads generate karne ke liye design ki gayi hai.</p>
+    <div class="info-box" style="margin-top:16px;">
+      <div class="box-title">Primary Goals</div>
+      <ul>
+        <li>Global brand awareness badhana — India, UAE, UK, USA, Africa, Southeast Asia</li>
+        <li>Direct product orders drive karna via aarkmedex.com</li>
+        <li>WhatsApp enquiries generate karna high-intent buyers se</li>
+        <li>Website visitors ko retarget karke cart recovery karna</li>
+        <li>Cost per result ₹30–₹80 ke beech maintain karna</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SECTION 2: BUDGET ALLOCATION -->
+  <div class="section">
+    <div class="section-title">2. Monthly Budget Allocation — ₹15,000–₹20,000</div>
+    <p>Budget ko 4 core campaign types mein split karein — awareness se conversion tak:</p>
+    <table style="margin-top:16px;">
+      <thead><tr><th>Campaign Type</th><th>Budget @₹15K/mo</th><th>Budget @₹20K/mo</th><th>Goal</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Awareness Ads</strong></td><td>₹3,000 (20%)</td><td>₹4,000 (20%)</td><td>Brand Reach & Impressions</td></tr>
+        <tr><td><strong>Traffic Ads</strong></td><td>₹3,750 (25%)</td><td>₹5,000 (25%)</td><td>Website Clicks</td></tr>
+        <tr><td><strong>Conversion Ads</strong></td><td>₹5,250 (35%)</td><td>₹7,000 (35%)</td><td>Direct Orders / Enquiries</td></tr>
+        <tr><td><strong>Retargeting Ads</strong></td><td>₹3,000 (20%)</td><td>₹4,000 (20%)</td><td>Recover Lost Visitors</td></tr>
+      </tbody>
+    </table>
+    <div class="warn-box" style="margin-top:14px;">
+      <strong>Note:</strong> Yeh budget directly Meta ko jaata hai. Management & creative fees is ke alawa hain. Conversion campaigns pe sabse zyada ROI milta hai — isliye sabse bada budget wahan rakha gaya hai.
+    </div>
+  </div>
+
+  <!-- SECTION 3: AUDIENCES -->
+  <div class="section">
+    <div class="section-title">3. Target Audience Strategy</div>
+    <div class="section-subtitle">Tier 1 — India Domestic</div>
+    <table>
+      <thead><tr><th>Parameter</th><th>Details</th></tr></thead>
+      <tbody>
+        <tr><td>Age</td><td>25–55 years</td></tr>
+        <tr><td>Gender</td><td>All (Men + Women equally)</td></tr>
+        <tr><td>Location</td><td>Mumbai, Delhi, Bangalore, Hyderabad, Chennai, Pune, Ahmedabad</td></tr>
+        <tr><td>Interests</td><td>Health & Wellness, Online Shopping, Medicine, Fitness</td></tr>
+        <tr><td>Behaviors</td><td>Online buyers, Health app users, Engaged shoppers</td></tr>
+      </tbody>
+    </table>
+    <div class="section-subtitle" style="margin-top:20px;">Tier 2 — International (High Priority)</div>
+    <table>
+      <thead><tr><th>Country / Region</th><th>Key Targeting Points</th></tr></thead>
+      <tbody>
+        <tr><td>UAE & Gulf (Dubai, Abu Dhabi, Riyadh)</td><td>Indian diaspora, South Asian expats, generic medicine buyers</td></tr>
+        <tr><td>United Kingdom</td><td>South Asian community, NHS supplement seekers</td></tr>
+        <tr><td>USA (NJ, TX, CA)</td><td>Indian-American community, generic drug seekers</td></tr>
+        <tr><td>Southeast Asia (Malaysia, Singapore)</td><td>Generic medicine demand, affordable pharma</td></tr>
+        <tr><td>Africa (Nigeria, Kenya, South Africa)</td><td>Affordable HIV, Antimalarial, Antiviral demand</td></tr>
+      </tbody>
+    </table>
+    <div class="section-subtitle" style="margin-top:20px;">Tier 3 — Custom & Lookalike Audiences</div>
+    <ul>
+      <li>Website Visitors (Meta Pixel se) — last 30 / 60 / 90 days</li>
+      <li>Customer Email List Upload — Lookalike banao</li>
+      <li>Video Viewers (50%+ watch time) — Warm audience</li>
+      <li>WhatsApp Enquiry Leads — Retarget karo</li>
+      <li>Add to Cart but not Purchased — Highest priority retargeting</li>
+    </ul>
+  </div>
+
+  <!-- SECTION 4: CAMPAIGNS -->
+  <div class="section">
+    <div class="section-title">4. Campaign Structure</div>
+
+    <div class="info-box">
+      <div class="box-title">Campaign 1: Brand Awareness — "Know AARK Medex"</div>
+      <ul>
+        <li><strong>Objective:</strong> Brand Awareness / Reach</li>
+        <li><strong>Budget:</strong> ₹3,000–4,000/month</li>
+        <li><strong>Format:</strong> Video ads (15–30 sec), Static brand creatives</li>
+        <li><strong>Copy Angle:</strong> "India ki most trusted global online pharmacy — 500+ medicines, doorstep delivery"</li>
+        <li><strong>Audience:</strong> Tier 1 + Tier 2 (Broad targeting)</li>
+        <li><strong>Placement:</strong> Facebook Feed, Instagram Feed, Reels, Stories</li>
+        <li><strong>KPI:</strong> CPM &lt; ₹80 | Reach &gt; 1,00,000/month</li>
+      </ul>
+    </div>
+
+    <div class="success-box">
+      <div class="box-title">Campaign 2: Traffic Ads — Product Category Pages</div>
+      <ul>
+        <li><strong>Objective:</strong> Traffic to aarkmedex.com product pages</li>
+        <li><strong>Budget:</strong> ₹3,750–5,000/month</li>
+        <li><strong>Format:</strong> Carousel ads (category-wise), Static posters</li>
+        <li><strong>Ad Sets:</strong> Sexual Wellness | HIV Medicines | Skin Care | Antiviral | Oncology</li>
+        <li><strong>Copy Angle:</strong> "Shop [Category] medicines online — authentic, affordable, delivered worldwide"</li>
+        <li><strong>KPI:</strong> CPC &lt; ₹8 | CTR &gt; 1.5%</li>
+      </ul>
+    </div>
+
+    <div class="warn-box">
+      <div class="box-title">Campaign 3: Conversion Ads — WhatsApp + Order Drive (HIGHEST PRIORITY)</div>
+      <ul>
+        <li><strong>Objective:</strong> Conversions (Purchases / WhatsApp Clicks / Lead Forms)</li>
+        <li><strong>Budget:</strong> ₹5,250–7,000/month</li>
+        <li><strong>Format:</strong> Video ads + Static offers + WhatsApp Click ads</li>
+        <li><strong>Copy Angle:</strong> "Order karo aaj | Worldwide shipping | +91 9822592562 pe directly message karo"</li>
+        <li><strong>CTA:</strong> WhatsApp Now / Order Now / Shop Now</li>
+        <li><strong>KPI:</strong> Cost per WhatsApp lead &lt; ₹50 | Cost per Purchase &lt; ₹200</li>
+      </ul>
+    </div>
+
+    <div class="purple-box">
+      <div class="box-title">Campaign 4: Retargeting — Recover Lost Sales</div>
+      <ul>
+        <li><strong>Objective:</strong> Re-engage visitors jo purchase nahi kiye</li>
+        <li><strong>Budget:</strong> ₹3,000–4,000/month</li>
+        <li><strong>Format:</strong> Dynamic product ads + Offer-based creatives</li>
+        <li><strong>Copy Angle:</strong> "Aapne dekha tha, ab order karo! Free consultation + Fast Delivery"</li>
+        <li><strong>Audience:</strong> Website visitors (30 days), Cart abandoners, Video viewers 75%+</li>
+        <li><strong>KPI:</strong> ROAS &gt; 3x | Cost per Purchase &lt; ₹150</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SECTION 5: CREATIVE PLAN -->
+  <div class="section">
+    <div class="section-title">5. Ad Creative Plan</div>
+    <table>
+      <thead><tr><th>Format</th><th>Qty/Month</th><th>Best For</th><th>Platform</th></tr></thead>
+      <tbody>
+        <tr><td>Video Ad (15–30 sec)</td><td><strong>4 videos</strong></td><td>Awareness + Conversion</td><td>FB + IG Reels + Stories</td></tr>
+        <tr><td>Carousel Ad</td><td><strong>3 sets</strong></td><td>Product Category Traffic</td><td>FB Feed + IG Feed</td></tr>
+        <tr><td>Static Poster</td><td><strong>8 posters</strong></td><td>All campaigns</td><td>All placements</td></tr>
+        <tr><td>Story Ad (Vertical)</td><td><strong>4 stories</strong></td><td>Offers + WhatsApp CTAs</td><td>IG + FB Stories</td></tr>
+        <tr><td>WhatsApp Click Ad</td><td><strong>2 ads</strong></td><td>Direct lead generation</td><td>FB + IG Feed</td></tr>
+        <tr><td>Lead Form Ad</td><td><strong>1 form</strong></td><td>International inquiries</td><td>Facebook</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SECTION 6: AD COPY -->
+  <div class="section">
+    <div class="section-title">6. Ready-to-Use Ad Copies</div>
+
+    <div class="section-subtitle">Hindi — Sexual Wellness Category</div>
+    <div class="copy-box">
+      <div class="headline">Headline: "Apni private health ki zaroorat? Ab ghar se order karo!"</div>
+      <div class="body-copy">Quality generic medicines, 100% discreet packaging, worldwide delivery. 500+ products, trusted by thousands globally. Abhi WhatsApp karo ya aarkmedex.com pe order karo.</div>
+      <span class="cta">WhatsApp Now</span> &nbsp; <span class="cta">Shop Now</span>
+    </div>
+
+    <div class="section-subtitle">English — HIV / Antiviral Category (International)</div>
+    <div class="copy-box">
+      <div class="headline">Headline: "Affordable HIV & Antiviral Medicines — Delivered Worldwide"</div>
+      <div class="body-copy">Access WHO-approved generic medicines at a fraction of branded prices. Trusted by patients across UAE, UK, Africa & Southeast Asia. Discreet shipping. Same-day dispatch available.</div>
+      <span class="cta">Order Now</span> &nbsp; <span class="cta">WhatsApp Us</span>
+    </div>
+
+    <div class="section-subtitle">Retargeting Copy</div>
+    <div class="copy-box">
+      <div class="headline">Headline: "Aapne cart mein add kiya tha... order karna reh gaya!"</div>
+      <div class="body-copy">Aapki medicines ready hain. Order karo aaj aur pao free consultation + fast worldwide delivery. Limited time offer!</div>
+      <span class="cta">Complete Your Order</span>
+    </div>
+  </div>
+
+  <!-- SECTION 7: WEEK PLAN -->
+  <div class="section">
+    <div class="section-title">7. Week-by-Week Execution Plan</div>
+
+    <div class="week-row">
+      <div class="week-badge">Week 1</div>
+      <div class="week-content">
+        <div class="task">Strategy & Setup</div>
+        <div class="deliver">Meta Pixel install, Audience research, Ad account setup, Content calendar ready. Pixel verify karo, Audiences save karo.</div>
+      </div>
+    </div>
+    <div class="week-row">
+      <div class="week-badge">Week 2</div>
+      <div class="week-content">
+        <div class="task">Creative Production</div>
+        <div class="deliver">Videos, posters, carousels, story ads, WhatsApp click ad copy banao. Sab creatives client approval ke liye ready.</div>
+      </div>
+    </div>
+    <div class="week-row">
+      <div class="week-badge">Week 3</div>
+      <div class="week-content">
+        <div class="task">Campaigns Launch</div>
+        <div class="deliver">Awareness + Traffic + Conversion campaigns live karo. Daily monitoring shuru. Pehle results visible honge.</div>
+      </div>
+    </div>
+    <div class="week-row">
+      <div class="week-badge">Week 4</div>
+      <div class="week-content">
+        <div class="task">Optimization & Reporting</div>
+        <div class="deliver">Underperforming ads pause karo, winners scale karo, retargeting launch karo. Monthly ROAS report + next month plan ready.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 8: KPIs -->
+  <div class="section">
+    <div class="section-title">8. Expected Results (KPIs)</div>
+    <div class="cards-grid">
+      <div class="kpi-card">
+        <div class="num">1.2L–2.5L</div>
+        <div class="label">Total Reach / Month</div>
+        <div class="sub">Unique people tak pahunchna</div>
+      </div>
+      <div class="kpi-card">
+        <div class="num">3L–7L</div>
+        <div class="label">Total Impressions</div>
+        <div class="sub">Ads kitni baar dikhi</div>
+      </div>
+      <div class="kpi-card">
+        <div class="num">1800–3500</div>
+        <div class="label">Website Clicks</div>
+        <div class="sub">aarkmedex.com pe traffic</div>
+      </div>
+      <div class="kpi-card">
+        <div class="num2">150–420</div>
+        <div class="label">WhatsApp Leads</div>
+        <div class="sub">Direct enquiries</div>
+      </div>
+      <div class="kpi-card">
+        <div class="num2">30–120</div>
+        <div class="label">Direct Orders</div>
+        <div class="sub">Monthly estimated</div>
+      </div>
+      <div class="kpi-card">
+        <div class="num">2.5x–5x</div>
+        <div class="label">Estimated ROAS</div>
+        <div class="sub">Return on ad spend</div>
+      </div>
+      <div class="kpi-card">
+        <div class="num">< ₹8</div>
+        <div class="label">Cost Per Click</div>
+        <div class="sub">CPC target</div>
+      </div>
+      <div class="kpi-card">
+        <div class="num">< ₹60</div>
+        <div class="label">Cost Per Lead</div>
+        <div class="sub">CPL target</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 9: SETUP CHECKLIST -->
+  <div class="section">
+    <div class="section-title">9. Technical Setup Checklist</div>
+    <div class="success-box">
+      <div class="box-title">Campaigns Live Karne Se Pehle — Zaroor Karo:</div>
+      <ul>
+        <li>Meta Business Manager account create & verify karo</li>
+        <li>aarkmedex.com pe Meta Pixel install karo (Events: PageView, AddToCart, Purchase, Contact)</li>
+        <li>Facebook Page & Instagram account connect karo Business Manager se</li>
+        <li>WhatsApp Business account link karo Click-to-WhatsApp ads ke liye</li>
+        <li>Payment method add karo Meta Ads account mein (Credit Card / UPI)</li>
+        <li>Ad account monthly spending limit set karo — ₹15,000 ya ₹20,000</li>
+        <li>Custom Audiences banao: Website Visitors, Customer List, Video Viewers</li>
+        <li>Conversion API (CAPI) setup karo accurate tracking ke liye</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SECTION 10: DO's & DON'Ts -->
+  <div class="section">
+    <div class="section-title">10. Pharma Advertising — Meta Policy Rules</div>
+    <div class="do-dont">
+      <div class="do-col">
+        <h4>✓ KYA KARO (Do's)</h4>
+        <ul>
+          <li>Generic medicine availability promote karo</li>
+          <li>"Consult your doctor" disclaimer lagao</li>
+          <li>Brand awareness & education-based ads chalao</li>
+          <li>Worldwide shipping & authentic products highlight karo</li>
+          <li>Landing page ko ad se match karo</li>
+          <li>Age-appropriate audience targeting karo</li>
+        </ul>
+      </div>
+      <div class="dont-col">
+        <h4>✗ KYA MAT KARO (Don'ts)</h4>
+        <ul>
+          <li>Prescription medicines directly "cure" ka claim mat karo</li>
+          <li>Unverified health claims ya miracle results mat dikhao</li>
+          <li>Controlled substances openly advertise mat karo</li>
+          <li>Misleading pricing ya hidden fees mat rakho</li>
+          <li>Personal health data bina consent collect mat karo</li>
+          <li>Under-18 audience ko age-restricted products mat dikhao</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p style="font-size:18px; font-weight:700; margin-bottom:8px;">A.A.R.K Medex — Meta Ads Strategy 2026</p>
+  <p style="font-size:14px; color:#b8d0ff;">
+    <a href="https://aarkmedex.com">aarkmedex.com</a> &nbsp;|&nbsp;
+    customer@aarkmedex.com &nbsp;|&nbsp;
+    +91 9822592562
+  </p>
+  <p style="font-size:12px; color:#7a9cc0; margin-top:10px;">Prepared by Digital Marketing Team · All rights reserved © 2026</p>
+</div>
+
+</body>
+</html>
